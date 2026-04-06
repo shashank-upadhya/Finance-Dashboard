@@ -16,7 +16,7 @@ This project focuses on delivering, client-side user experience. By utilizing Re
 
 **1. Clone the repository**
 \`\`\`bash
-git clone https://github.com/your-username/fintech-dashboard.git
+git clone https://github.com/shashank-upadhya/fintech-dashboard.git
 cd fintech-dashboard
 \`\`\`
 
