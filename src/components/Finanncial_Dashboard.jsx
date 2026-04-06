@@ -688,7 +688,7 @@ function Sidebar({ view, setView, role, setRole, collapsed }) {
       <Box sx={{ height:58, display:"flex", alignItems:"center",
                  justifyContent:collapsed?"center":"flex-start",
                  px:collapsed?0:2.5, borderBottom:`1px solid ${C.border}` }}>
-        <a href="https://zorvyn.io/" target="_blank" rel="noopener noreferrer" style={{ display:"flex" }}>
+        <a href="https://zorvyn.org/" target="_blank" rel="noopener noreferrer" style={{ display:"flex" }}>
           <img src={logo} alt="Zorvyn" style={{ height:26, width:"auto", objectFit:"contain" }} />
         </a>
       </Box>
